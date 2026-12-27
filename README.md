@@ -1,6 +1,6 @@
 # PitchSim recreation
 
-This is a recreation of [PitchSim](https://github.com/caldred/PitchSim) by [caldred](https://github.com/caldred). The original idea, method and run values are theirs. This version rebuilds the method step by step, with some changes listed below. It is not the official project. It's a part of a larger analysis to compare stuff models from different methods.
+This is a recreation of [PitchSim](https://github.com/caldred/PitchSim). The original idea, method and run values are theirs. This version rebuilds the method step by step, with some changes listed below. It is not the official project. It's a part of a larger analysis to compare stuff models from different methods.
 
 
 ## Files
